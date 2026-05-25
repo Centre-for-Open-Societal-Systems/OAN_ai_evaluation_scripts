@@ -1,0 +1,424 @@
+{
+  "dataset_name": "amqa",
+  "task_type": "qa",
+  "version": "1.0",
+  "license": "Research Use",
+  "source_url": "https://github.com/semantic-systems/amharic-qa",
+  "split": "test",
+  "num_samples": 59,
+  "samples": [
+    {
+      "sample_id": "amqa_001",
+      "input_text": "የኢትዮጵያ ዋና ከተማ የት ነው?",
+      "expected_output": "አዲስ አበባ",
+      "context": "ኢትዮጵያ በምስራቅ አፍሪካ የምትገኝ አገር ናት። ዋና ከተማዋ አዲስ አበባ ሲሆን በአፍሪካ ኅብረት ዋና ቤተ መንግሥት ተቀምጣለች።",
+      "metadata": {"topic": "geography", "difficulty": "easy"}
+    },
+    {
+      "sample_id": "amqa_002",
+      "input_text": "የአፍሪካ ኅብረት ዋና ቤተ መንግሥት የት ይገኛል?",
+      "expected_output": "አዲስ አበባ",
+      "context": "የአፍሪካ ኅብረት ዋና ቤተ መንግሥት በኢትዮጵያ ዋና ከተማ አዲስ አበባ ይገኛል።",
+      "metadata": {"topic": "organizations", "difficulty": "medium"}
+    },
+    {
+      "sample_id": "amqa_003",
+      "input_text": "ኢትዮጵያ በየትኛው አህጉር ትገኛለች?",
+      "expected_output": "አፍሪካ",
+      "context": "ኢትዮጵያ በአፍሪካ አህጉር በምስራቅ አፍሪካ የምትገኝ ሀገር ናት።",
+      "metadata": {"topic": "geography", "difficulty": "easy"}
+    },
+    {
+      "sample_id": "amqa_004",
+      "input_text": "የኢትዮጵያ ህዝብ ብዛት ምን ያህል ነው?",
+      "expected_output": "ከ120 ሚሊዮን በላይ",
+      "context": "ኢትዮጵያ በአፍሪካ ሁለተኛዋ ከፍተኛ የህዝብ ብዛት ያላት ሀገር ናት። የህዝብ ቁጥሯ ከ120 ሚሊዮን በላይ ነው።",
+      "metadata": {"topic": "demographics", "difficulty": "medium"}
+    },
+    {
+      "sample_id": "amqa_005",
+      "input_text": "የኢትዮጵያ ኦፊሴላዊ የስራ ቋንቋ ምንድን ነው?",
+      "expected_output": "አማርኛ",
+      "context": "አማርኛ የኢትዮጵያ ፌዴራል መንግሥት ኦፊሴላዊ የስራ ቋንቋ ነው። በመላው ሀገሪቱ በሰፊው ጥቅም ላይ ይውላል።",
+      "metadata": {"topic": "language", "difficulty": "easy"}
+    },
+    {
+      "sample_id": "amqa_006",
+      "input_text": "ኢትዮጵያ ከየትኛው ሀገር ጋር ድንበር ትጋራለች?",
+      "expected_output": "ከኬንያ, ሱዳን, ደቡብ ሱዳን, ኤርትራ, ጅቡቲ እና ሶማሊያ",
+      "context": "ኢትዮጵያ በስድስት ሀገሮች የተከበበች የምስራቅ አፍሪካ ሀገር ናት። ከኬንያ, ሱዳን, ደቡብ ሱዳን, ኤርትራ, ጅቡቲ እና ሶማሊያ ጋር ድንበር ትጋራለች።",
+      "metadata": {"topic": "geography", "difficulty": "hard"}
+    },
+    {
+      "sample_id": "amqa_007",
+      "input_text": "የኢትዮጵያ ብሄራዊ ምግብ ምንድን ነው?",
+      "expected_output": "እንጀራ እና ወጥ",
+      "context": "እንጀራ እና ወጥ የኢትዮጵያ ባህላዊ እና ብሄራዊ ምግብ ሲሆን በሀገሪቱ ውስጥ በሰፊው ይቀርባል።",
+      "metadata": {"topic": "culture", "difficulty": "easy"}
+    },
+    {
+      "sample_id": "amqa_008",
+      "input_text": "ኢትዮጵያ መቼ ነፃነቷን አግኝታለች?",
+      "expected_output": "ኢትዮጵያ ቅኝ ግዛት የማትሆን ጥንታዊ ሀገር ናት",
+      "context": "ኢትዮጵያ በአፍሪካ ውስጥ ቅኝ ግዛት ያልሆነች ጥንታዊት ሀገር ናት። ከአጭር የጣሊያን ወረራ በስተቀር ነፃነቷን ጠብቃ አርታለች።",
+      "metadata": {"topic": "history", "difficulty": "medium"}
+    },
+    {
+      "sample_id": "amqa_009",
+      "input_text": "የኢትዮጵያ የገንዘብ ምንዛሪ ምንድን ነው?",
+      "expected_output": "ብር",
+      "context": "ብር የኢትዮጵያ የገንዘብ ምንዛሪ ነው። አንድ ብር በ100 ሳንቲም ይከፈላል።",
+      "metadata": {"topic": "economy", "difficulty": "easy"}
+    },
+    {
+      "sample_id": "amqa_010",
+      "input_text": "የኢትዮጵያ ጥንታዊ ስም ምን ነበር?",
+      "expected_output": "አቢሲኒያ",
+      "context": "ኢትዮጵያ በጥንት ዘመን አቢሲኒያ በመባል ትታወቅ ነበር። ይህ ስም ለብዙ ዘመናት ጥቅም ላይ የዋለ ሲሆን አሁንም በአንዳንድ ሀገሮች ይታወቃል።",
+      "metadata": {"topic": "history", "difficulty": "medium"}
+    },
+    {
+      "sample_id": "amqa_011",
+      "input_text": "የአድዋ ጦርነት መቼ ተካሄደ?",
+      "expected_output": "በ1896 ዓ.ም.",
+      "context": "የአድዋ ጦርነት በ1896 ዓ.ም. የተካሄደ ታሪካዊ ጦርነት ሲሆን ኢትዮጵያ የጣሊያንን ወረራ አሸንፋለች። ይህ ድል ለመላው አፍሪካ ትልቅ ትርጉም ነበረው።",
+      "metadata": {"topic": "history", "difficulty": "medium"}
+    },
+    {
+      "sample_id": "amqa_012",
+      "input_text": "ሉሲ ምንድን ናት?",
+      "expected_output": "የጥንት የሰው ዘር ቅሪተ አካል",
+      "context": "ሉሲ በኢትዮጵያ አፋር ክልል የተገኘች የ3.2 ሚሊዮን ዓመት ዕድሜ ያላት የጥንት የሰው ዘር ቅሪተ አካል ናት። በአማርኛ ድንቅነሽ ትባላለች።",
+      "metadata": {"topic": "science", "difficulty": "medium"}
+    },
+    {
+      "sample_id": "amqa_013",
+      "input_text": "ሉሲ በአማርኛ ምን ትባላለች?",
+      "expected_output": "ድንቅነሽ",
+      "context": "በኢትዮጵያ አፋር ክልል የተገኘችው ጥንታዊ ቅሪተ አካል በአማርኛ ድንቅነሽ ተብላ ትጠራለች። በእንግሊዝኛ ሉሲ በመባል ትታወቃለች።",
+      "metadata": {"topic": "science", "difficulty": "easy"}
+    },
+    {
+      "sample_id": "amqa_014",
+      "input_text": "የኢትዮጵያ ብሄራዊ ቡና ሥነ ሥርዓት ምን ይባላል?",
+      "expected_output": "የቡና ሥነ ሥርዓት (ቡና ማፍላት)",
+      "context": "የኢትዮጵያ የቡና ሥነ ሥርዓት ወይም ቡና ማፍላት ባህላዊ ሂደት ሲሆን ቡና ሶስት ጊዜ ይጠጣል፤ አቦል፣ ቶና እና በረካ ይባላሉ።",
+      "metadata": {"topic": "culture", "difficulty": "easy"}
+    },
+    {
+      "sample_id": "amqa_015",
+      "input_text": "የኢትዮጵያ ቡና ሶስቱ ዙሮች ምን ይባላሉ?",
+      "expected_output": "አቦል፣ ቶና እና በረካ",
+      "context": "በኢትዮጵያ ባህላዊ የቡና ሥነ ሥርዓት ቡና ሶስት ጊዜ ይጠጣል። እነዚህም አቦል፣ ቶና እና በረካ ይባላሉ።",
+      "metadata": {"topic": "culture", "difficulty": "medium"}
+    },
+    {
+      "sample_id": "amqa_016",
+      "input_text": "ላሊበላ ምንድን ነው?",
+      "expected_output": "ከድንጋይ የተቀረጹ ቤተ ክርስቲያናት ያሉበት ታሪካዊ ቦታ",
+      "context": "ላሊበላ በሰሜን ኢትዮጵያ አማራ ክልል የሚገኝ ታሪካዊ ቦታ ሲሆን 11 ከድንጋይ የተቀረጹ ቤተ ክርስቲያናት አሉት። በዩኔስኮ የዓለም ቅርስ ተመዝግቧል።",
+      "metadata": {"topic": "culture", "difficulty": "easy"}
+    },
+    {
+      "sample_id": "amqa_017",
+      "input_text": "በላሊበላ ስንት ቤተ ክርስቲያናት አሉ?",
+      "expected_output": "11",
+      "context": "ላሊበላ 11 ከድንጋይ የተቀረጹ ቤተ ክርስቲያናት ያሉት ታሪካዊ ቦታ ነው። እነዚህ ቤተ ክርስቲያናት በ12ኛው ክፍለ ዘመን የተገነቡ ናቸው።",
+      "metadata": {"topic": "culture", "difficulty": "medium"}
+    },
+    {
+      "sample_id": "amqa_018",
+      "input_text": "ቴዎድሮስ ንጉሥ ማን ነበሩ?",
+      "expected_output": "ዘመናዊ ኢትዮጵያን ያቋቋሙ ንጉሥ",
+      "context": "ንጉሥ ቴዎድሮስ ዳግማዊ ዘመናዊ ኢትዮጵያን ያቋቋሙ ንጉሥ ናቸው። ኢትዮጵያን ለማዘመን እና ለማዋሃድ ብዙ ሰርተዋል።",
+      "metadata": {"topic": "history", "difficulty": "medium"}
+    },
+    {
+      "sample_id": "amqa_019",
+      "input_text": "ጤፍ ምንድን ነው?",
+      "expected_output": "እንጀራ የሚሰራበት የኢትዮጵያ ባህላዊ እህል",
+      "context": "ጤፍ የኢትዮጵያ ባህላዊ እህል ሲሆን እንጀራ ለመስራት ዋናው ግብአት ነው። ጤፍ ብዙ ንጥረ ነገር ያለው እና ግሉተን ነፃ የሆነ እህል ነው።",
+      "metadata": {"topic": "agriculture", "difficulty": "easy"}
+    },
+    {
+      "sample_id": "amqa_020",
+      "input_text": "የኢትዮጵያ ዘመን አቆጣጠር ከምዕራባዊው ምን ያህል ዓመት ይለያል?",
+      "expected_output": "ከ7 እስከ 8 ዓመት ወደኋላ",
+      "context": "የኢትዮጵያ ዘመን አቆጣጠር ከምዕራባዊው ግሪጎሪያን ዘመን አቆጣጠር ከ7 እስከ 8 ዓመት ወደኋላ ይገኛል። ኢትዮጵያ 13 ወራት አሏት።",
+      "metadata": {"topic": "culture", "difficulty": "medium"}
+    },
+    {
+      "sample_id": "amqa_021",
+      "input_text": "ኢትዮጵያ ስንት ወራት አሏት?",
+      "expected_output": "13",
+      "context": "የኢትዮጵያ ዘመን አቆጣጠር 13 ወራት አሉት። 12ቱ ወራት እያንዳንዳቸው 30 ቀናት ሲኖራቸው 13ኛው ወር ጳጉሜ 5 ወይም 6 ቀናት አሉት።",
+      "metadata": {"topic": "culture", "difficulty": "easy"}
+    },
+    {
+      "sample_id": "amqa_022",
+      "input_text": "13ኛው የኢትዮጵያ ወር ምን ይባላል?",
+      "expected_output": "ጳጉሜ",
+      "context": "ጳጉሜ 13ኛው የኢትዮጵያ ወር ሲሆን 5 ወይም 6 ቀናት አሉት። ይህ ኢትዮጵያን 13 ወር ያላት ሀገር ያደርጋታል።",
+      "metadata": {"topic": "culture", "difficulty": "easy"}
+    },
+    {
+      "sample_id": "amqa_023",
+      "input_text": "ሐይቅ ጣና የት ይገኛል?",
+      "expected_output": "በአማራ ክልል ባህር ዳር አቅራቢያ",
+      "context": "ሐይቅ ጣና የኢትዮጵያ ትልቁ ሐይቅ ሲሆን በአማራ ክልል ባህር ዳር አቅራቢያ ይገኛል። የዓባይ ወንዝ ምንጭ ነው።",
+      "metadata": {"topic": "geography", "difficulty": "medium"}
+    },
+    {
+      "sample_id": "amqa_024",
+      "input_text": "የዓባይ ወንዝ ምንጭ የት ነው?",
+      "expected_output": "ሐይቅ ጣና",
+      "context": "ዓባይ ወንዝ ከሐይቅ ጣና ይመነጫል። ዓባይ ረጅሙ የአፍሪካ ወንዝ ሲሆን ከኢትዮጵያ ተነስቶ ወደ ሜዲትራኒያን ባህር ይፈሳል።",
+      "metadata": {"topic": "geography", "difficulty": "easy"}
+    },
+    {
+      "sample_id": "amqa_025",
+      "input_text": "የኢትዮጵያ ብሄራዊ ባንዲራ ምን ቀለሞች አሉት?",
+      "expected_output": "አረንጓዴ፣ ቢጫ እና ቀይ",
+      "context": "የኢትዮጵያ ብሄራዊ ባንዲራ ሶስት ቀለሞች አሉት፤ አረንጓዴ፣ ቢጫ እና ቀይ። እነዚህ ቀለሞች ለብዙ የአፍሪካ ሀገሮች ባንዲራዎች ምንጭ ሆነዋል።",
+      "metadata": {"topic": "culture", "difficulty": "easy"}
+    },
+    {
+      "sample_id": "amqa_026",
+      "input_text": "የሲሚየን ተራሮች ብሄራዊ ፓርክ የት ይገኛል?",
+      "expected_output": "በሰሜን ኢትዮጵያ",
+      "context": "የሲሚየን ተራሮች ብሄራዊ ፓርክ በሰሜን ኢትዮጵያ የሚገኝ ሲሆን በዩኔስኮ የዓለም ቅርስ ተመዝግቧል። ራስ ዳሸን ተራራ በዚህ ፓርክ ውስጥ ይገኛል።",
+      "metadata": {"topic": "geography", "difficulty": "medium"}
+    },
+    {
+      "sample_id": "amqa_027",
+      "input_text": "የኢትዮጵያ ከፍተኛው ተራራ ምን ይባላል?",
+      "expected_output": "ራስ ዳሸን",
+      "context": "ራስ ዳሸን የኢትዮጵያ ከፍተኛው ተራራ ሲሆን ቁመቱ 4,550 ሜትር ነው። በሲሚየን ተራሮች ብሄራዊ ፓርክ ውስጥ ይገኛል።",
+      "metadata": {"topic": "geography", "difficulty": "medium"}
+    },
+    {
+      "sample_id": "amqa_028",
+      "input_text": "ዋሊያ ፍየል ምንድን ነው?",
+      "expected_output": "በኢትዮጵያ ብቻ የሚገኝ ብርቅ እንስሳ",
+      "context": "ዋሊያ ፍየል በኢትዮጵያ ሲሚየን ተራሮች ብቻ የሚገኝ ብርቅ እንስሳ ነው። ይህ እንስሳ ለመጥፋት የተቃረበ ዝርያ ነው።",
+      "metadata": {"topic": "nature", "difficulty": "medium"}
+    },
+    {
+      "sample_id": "amqa_029",
+      "input_text": "ገላዳ ጦጣ የት ይገኛል?",
+      "expected_output": "በኢትዮጵያ ከፍተኛ ቦታዎች",
+      "context": "ገላዳ ጦጣ በኢትዮጵያ ከፍተኛ ቦታዎች ብቻ የሚገኝ ልዩ ዝርያ ነው። ይህ ጦጣ ሣር በመብላት የሚታወቅ ሲሆን በሲሚየን ተራሮች ይበዛል።",
+      "metadata": {"topic": "nature", "difficulty": "medium"}
+    },
+    {
+      "sample_id": "amqa_030",
+      "input_text": "የኢትዮጵያ ቡና ከየት ተገኘ?",
+      "expected_output": "ከካፋ ክልል",
+      "context": "ቡና በመጀመሪያ ከኢትዮጵያ ካፋ ክልል የተገኘ ሲሆን ከዚያ ወደ ዓለም ተስፋፍቷል። ካፋ ለቡና (coffee) ስም ምንጭ ነው ተብሎ ይታመናል።",
+      "metadata": {"topic": "history", "difficulty": "medium"}
+    },
+    {
+      "sample_id": "amqa_031",
+      "input_text": "ግዕዝ ፊደል ለየትኞቹ ቋንቋዎች ጥቅም ላይ ይውላል?",
+      "expected_output": "ለአማርኛ እና ለትግርኛ",
+      "context": "ግዕዝ ፊደል ጥንታዊ የጽሕፈት ስርዓት ሲሆን ለአማርኛ እና ለትግርኛ ቋንቋዎች ጥቅም ላይ ይውላል። ይህ ፊደል አቡጊዳ ዓይነት ነው።",
+      "metadata": {"topic": "language", "difficulty": "medium"}
+    },
+    {
+      "sample_id": "amqa_032",
+      "input_text": "የግዕዝ ፊደል ምን ዓይነት የጽሕፈት ስርዓት ነው?",
+      "expected_output": "አቡጊዳ",
+      "context": "የግዕዝ ፊደል አቡጊዳ ዓይነት የጽሕፈት ስርዓት ነው። እያንዳንዱ ፊደል ተነባቢ እና አናባቢ ድምጽ ያካትታል።",
+      "metadata": {"topic": "language", "difficulty": "hard"}
+    },
+    {
+      "sample_id": "amqa_033",
+      "input_text": "ኢትዮጵያ ውስጥ ስንት ክልሎች አሉ?",
+      "expected_output": "12",
+      "context": "ኢትዮጵያ 12 ክልሎች አሏት። እነዚህም ትግራይ፣ አፋር፣ አማራ፣ ኦሮሚያ፣ ሶማሌ፣ ቤንሻንጉል-ጉሙዝ፣ ደቡብ፣ ጋምቤላ፣ ሀረሪ፣ ሲዳማ፣ ደቡብ ምዕራብ እና ማዕከላዊ ኢትዮጵያ ናቸው።",
+      "metadata": {"topic": "politics", "difficulty": "medium"}
+    },
+    {
+      "sample_id": "amqa_034",
+      "input_text": "የኢትዮጵያ ትልቁ ክልል የትኛው ነው?",
+      "expected_output": "ኦሮሚያ",
+      "context": "ኦሮሚያ በስፋት እና በህዝብ ብዛት የኢትዮጵያ ትልቁ ክልል ነው። ዋና ከተማው አዲስ አበባ (ፊንፊኔ) ነው።",
+      "metadata": {"topic": "geography", "difficulty": "medium"}
+    },
+    {
+      "sample_id": "amqa_035",
+      "input_text": "ምስቅልና ምንድን ነው?",
+      "expected_output": "የኢትዮጵያ ኦርቶዶክስ ቤተ ክርስቲያን በዓል",
+      "context": "ምስቅልና (ምስቀል) የመስቀል በዓል ሲሆን የኢትዮጵያ ኦርቶዶክስ ቤተ ክርስቲያን ዋና በዓላት አንዱ ነው። በዩኔስኮ የማይዳሰስ ቅርስ ተመዝግቧል።",
+      "metadata": {"topic": "culture", "difficulty": "easy"}
+    },
+    {
+      "sample_id": "amqa_036",
+      "input_text": "ጥምቀት ምንድን ነው?",
+      "expected_output": "የኢየሱስ ክርስቶስ ጥምቀት የሚታሰብበት የኢትዮጵያ በዓል",
+      "context": "ጥምቀት የኢየሱስ ክርስቶስ ጥምቀት የሚታሰብበት ታላቅ የኢትዮጵያ ኦርቶዶክስ ቤተ ክርስቲያን በዓል ነው። በዩኔስኮ የማይዳሰስ ቅርስ ተመዝግቧል።",
+      "metadata": {"topic": "culture", "difficulty": "easy"}
+    },
+    {
+      "sample_id": "amqa_037",
+      "input_text": "ሀረር ጀጎል ምንድን ነው?",
+      "expected_output": "በሀረር የሚገኝ ጥንታዊ ግንብ ያለው ከተማ",
+      "context": "ሀረር ጀጎል በምስራቅ ኢትዮጵያ ሀረር ከተማ የሚገኝ ጥንታዊ ግንብ ያለው ከተማ ነው። 82 መስጊዶች ያሉት ሲሆን በዩኔስኮ የዓለም ቅርስ ተመዝግቧል።",
+      "metadata": {"topic": "culture", "difficulty": "medium"}
+    },
+    {
+      "sample_id": "amqa_038",
+      "input_text": "አክሱም ምን ነበር?",
+      "expected_output": "ጥንታዊ የኢትዮጵያ ስልጣኔ እና መንግሥት",
+      "context": "የአክሱም መንግሥት ጥንታዊ የኢትዮጵያ ስልጣኔ ሲሆን ከክርስቶስ ልደት በፊት ጀምሮ ለብዙ ዘመናት ኃያል መንግሥት ነበር። ሐውልቶቹ ዛሬም ይገኛሉ።",
+      "metadata": {"topic": "history", "difficulty": "medium"}
+    },
+    {
+      "sample_id": "amqa_039",
+      "input_text": "የአክሱም ሐውልቶች ለምን ይታወቃሉ?",
+      "expected_output": "ትልልቅ የድንጋይ ሐውልቶች (ኦቤሊስኮች) ናቸው",
+      "context": "የአክሱም ሐውልቶች ትልልቅ የድንጋይ ሐውልቶች ወይም ኦቤሊስኮች ሲሆኑ ከጥንታዊ አክሱም ስልጣኔ የቀሩ ናቸው። ከፍተኛው 24 ሜትር ቁመት አለው።",
+      "metadata": {"topic": "history", "difficulty": "medium"}
+    },
+    {
+      "sample_id": "amqa_040",
+      "input_text": "ኢትዮጵያ በኦሎምፒክ ለመጀመሪያ ጊዜ መቼ ተካፈለች?",
+      "expected_output": "በ1956 ሜልበርን ኦሎምፒክ",
+      "context": "ኢትዮጵያ በ1956 ሜልበርን ኦሎምፒክ ለመጀመሪያ ጊዜ ተካፈለች። ከዚያ ወዲህ በረጅም ርቀት ሩጫ ብዙ ሜዳሊያዎችን አሸንፋለች።",
+      "metadata": {"topic": "sports", "difficulty": "hard"}
+    },
+    {
+      "sample_id": "amqa_041",
+      "input_text": "አቤቤ ቢቂላ ለምን ይታወቃል?",
+      "expected_output": "በባዶ እግሩ ማራቶን አሸንፎ ለኦሎምፒክ ወርቅ ሜዳሊያ",
+      "context": "አቤቤ ቢቂላ በ1960 ሮም ኦሎምፒክ በባዶ እግሩ ማራቶን አሸንፎ ወርቅ ሜዳሊያ ያገኘ ታዋቂ ኢትዮጵያዊ አትሌት ነው።",
+      "metadata": {"topic": "sports", "difficulty": "easy"}
+    },
+    {
+      "sample_id": "amqa_042",
+      "input_text": "ኢትዮጵያ ውስጥ ስንት ቋንቋዎች ይነገራሉ?",
+      "expected_output": "ከ80 በላይ",
+      "context": "ኢትዮጵያ ከ80 በላይ ቋንቋዎች የሚነገሩባት ብዝሃ-ቋንቋ ሀገር ናት። ዋና ዋናዎቹ አማርኛ፣ ኦሮምኛ፣ ትግርኛ እና ሶማሊኛ ናቸው።",
+      "metadata": {"topic": "language", "difficulty": "medium"}
+    },
+    {
+      "sample_id": "amqa_043",
+      "input_text": "የኢትዮጵያ አየር ንብረት ምን ይመስላል?",
+      "expected_output": "ከሞቃታማ እስከ ቀዝቃዛ የተለያየ አየር ንብረት አላት",
+      "context": "ኢትዮጵያ ከሞቃታማ ዝቅተኛ ቦታዎች እስከ ቀዝቃዛ ከፍተኛ ቦታዎች የተለያየ አየር ንብረት አላት። ይህ በከፍታ ልዩነት ምክንያት ነው።",
+      "metadata": {"topic": "geography", "difficulty": "medium"}
+    },
+    {
+      "sample_id": "amqa_044",
+      "input_text": "ዳናኪል ጥልቁ ምንድን ነው?",
+      "expected_output": "በዓለም ከሚገኙ ዝቅተኛ እና ሞቃት ቦታዎች አንዱ",
+      "context": "ዳናኪል ጥልቁ በአፋር ክልል የሚገኝ ሲሆን በዓለም ከሚገኙ ዝቅተኛ እና ሞቃት ቦታዎች አንዱ ነው። ከባህር ወለል 125 ሜትር ዝቅ ብሎ ይገኛል።",
+      "metadata": {"topic": "geography", "difficulty": "hard"}
+    },
+    {
+      "sample_id": "amqa_045",
+      "input_text": "የእርታ አሌ እሳተ ጎመራ የት ይገኛል?",
+      "expected_output": "በአፋር ክልል ዳናኪል",
+      "context": "እርታ አሌ በአፋር ክልል ዳናኪል የሚገኝ ንቁ እሳተ ጎመራ ሲሆን ቋሚ የላቫ ሐይቅ ያለው ከጥቂት እሳተ ጎመራዎች አንዱ ነው።",
+      "metadata": {"topic": "geography", "difficulty": "hard"}
+    },
+    {
+      "sample_id": "amqa_046",
+      "input_text": "ኢትዮጵያ ውስጥ ዋና ዋናዎቹ ሃይማኖቶች ምን ምን ናቸው?",
+      "expected_output": "ክርስትና እና ኢስላም",
+      "context": "ኢትዮጵያ ውስጥ ዋና ዋናዎቹ ሃይማኖቶች ክርስትና እና ኢስላም ናቸው። የኢትዮጵያ ኦርቶዶክስ ቤተ ክርስቲያን ጥንታዊ ቤተ ክርስቲያን ናት።",
+      "metadata": {"topic": "religion", "difficulty": "easy"}
+    },
+    {
+      "sample_id": "amqa_047",
+      "input_text": "የኢትዮጵያ አዲስ ዓመት መቼ ነው?",
+      "expected_output": "መስከረም 1 (በሴፕቴምበር 11 ወይም 12)",
+      "context": "የኢትዮጵያ አዲስ ዓመት (እንቁጣጣሽ) መስከረም 1 ይከበራል። ይህ በምዕራባዊ ዘመን አቆጣጠር ሴፕቴምበር 11 ወይም 12 ላይ ይወድቃል።",
+      "metadata": {"topic": "culture", "difficulty": "easy"}
+    },
+    {
+      "sample_id": "amqa_048",
+      "input_text": "የታላቁ ህዳሴ ግድብ በየትኛው ወንዝ ላይ ይገነባል?",
+      "expected_output": "በዓባይ (ናይል) ወንዝ",
+      "context": "የታላቁ የኢትዮጵያ ህዳሴ ግድብ (GERD) በዓባይ ወንዝ ላይ እየተገነባ ያለ ትልቅ የኃይል ማመንጫ ግድብ ነው። ሲጠናቀቅ በአፍሪካ ትልቁ የውሃ ኃይል ማመንጫ ይሆናል።",
+      "metadata": {"topic": "infrastructure", "difficulty": "easy"}
+    },
+    {
+      "sample_id": "amqa_049",
+      "input_text": "ኢትዮጵያ ውስጥ ቡና ለኤክስፖርት ምን ያህል ድርሻ አለው?",
+      "expected_output": "ትልቁ የኤክስፖርት ምርት ነው",
+      "context": "ቡና የኢትዮጵያ ትልቁ የኤክስፖርት ምርት ሲሆን ከጠቅላላ ኤክስፖርት ገቢ ትልቅ ድርሻ ይይዛል። ኢትዮጵያ በአፍሪካ ቀዳሚ የቡና አምራች ናት።",
+      "metadata": {"topic": "economy", "difficulty": "medium"}
+    },
+    {
+      "sample_id": "amqa_050",
+      "input_text": "ጎንደር ለምን ይታወቃል?",
+      "expected_output": "ለጥንታዊ ቤተ መንግሥቶቹ (ፋሲለደስ ግቢ)",
+      "context": "ጎንደር በ17ኛው ክፍለ ዘመን የኢትዮጵያ ዋና ከተማ የነበረች ከተማ ናት። ለጥንታዊ ቤተ መንግሥቶቿ በተለይም ፋሲለደስ ግቢ ትታወቃለች። በዩኔስኮ የዓለም ቅርስ ተመዝግባለች።",
+      "metadata": {"topic": "history", "difficulty": "medium"}
+    },
+    {
+      "sample_id": "amqa_051",
+      "input_text": "እንሰት ምንድን ነው?",
+      "expected_output": "ቆጮ እና ቡላ የሚገኝበት የኢትዮጵያ ባህላዊ ተክል",
+      "context": "እንሰት የኢትዮጵያ ባህላዊ ተክል ሲሆን ቆጮ እና ቡላ ይገኝበታል። በደቡብ ኢትዮጵያ በሰፊው ይመረታል። ለሚሊዮኖች ዋና ምግብ ምንጭ ነው።",
+      "metadata": {"topic": "agriculture", "difficulty": "easy"}
+    },
+    {
+      "sample_id": "amqa_052",
+      "input_text": "ኢትዮጵያ ውስጥ ዋና ዋናዎቹ የእህል ሰብሎች ምን ምን ናቸው?",
+      "expected_output": "ጤፍ፣ ስንዴ፣ ገብስ፣ በቆሎ እና ማሽላ",
+      "context": "ኢትዮጵያ ውስጥ ዋና ዋናዎቹ የእህል ሰብሎች ጤፍ፣ ስንዴ፣ ገብስ፣ በቆሎ እና ማሽላ ናቸው። ጤፍ ለእንጀራ ዋና ግብአት ሲሆን ስንዴ እና ገብስ በከፍተኛ ቦታዎች ይመረታሉ።",
+      "metadata": {"topic": "agriculture", "difficulty": "medium"}
+    },
+    {
+      "sample_id": "amqa_053",
+      "input_text": "ኢትዮጵያ ውስጥ ቻት ለምን ይመረታል?",
+      "expected_output": "ለአገር ውስጥ ፍጆታ እና ለኤክስፖርት",
+      "context": "ቻት በኢትዮጵያ ምስራቅ ክፍል በሰፊው የሚመረት ተክል ሲሆን ለአገር ውስጥ ፍጆታ እና ለኤክስፖርት ይውላል። ከቡና ቀጥሎ ዋና የኤክስፖርት ምርት ነው።",
+      "metadata": {"topic": "agriculture", "difficulty": "medium"}
+    },
+    {
+      "sample_id": "amqa_054",
+      "input_text": "የኢትዮጵያ ግብርና ከጠቅላላ ሀገራዊ ምርት ምን ያህል ድርሻ አለው?",
+      "expected_output": "ወደ 40 በመቶ ገደማ",
+      "context": "ግብርና የኢትዮጵያ ኢኮኖሚ ዋና ምሰሶ ሲሆን ከጠቅላላ ሀገራዊ ምርት ወደ 40 በመቶ ገደማ ድርሻ አለው። ከ80 በመቶ በላይ ህዝብ በግብርና ይተዳደራል።",
+      "metadata": {"topic": "agriculture", "difficulty": "hard"}
+    },
+    {
+      "sample_id": "amqa_055",
+      "input_text": "ኢትዮጵያ ውስጥ ስንት በመቶ ህዝብ በግብርና ይተዳደራል?",
+      "expected_output": "ከ80 በመቶ በላይ",
+      "context": "ከ80 በመቶ በላይ የኢትዮጵያ ህዝብ በግብርና ይተዳደራል። አብዛኛው አርሶ አደር ባህላዊ የእርሻ ዘዴ ይጠቀማል።",
+      "metadata": {"topic": "agriculture", "difficulty": "medium"}
+    },
+    {
+      "sample_id": "amqa_056",
+      "input_text": "ኢትዮጵያ ውስጥ ዋና ዋናዎቹ ቅባት እህሎች ምን ምን ናቸው?",
+      "expected_output": "ኑግ፣ ሰሊጥ እና ተልባ",
+      "context": "ኢትዮጵያ ውስጥ ዋና ዋናዎቹ ቅባት እህሎች ኑግ፣ ሰሊጥ እና ተልባ ናቸው። ሰሊጥ ለኤክስፖርት ዋና ምርት ሲሆን ኑግ ለአገር ውስጥ ፍጆታ ይውላል።",
+      "metadata": {"topic": "agriculture", "difficulty": "medium"}
+    },
+    {
+      "sample_id": "amqa_057",
+      "input_text": "በኢትዮጵያ ዋና ዋናዎቹ የከብት ዝርያዎች ምን ምን ናቸው?",
+      "expected_output": "ቦረና፣ ሆሮ እና ፎገራ",
+      "context": "ኢትዮጵያ በአፍሪካ ትልቁ የከብት ህዝብ ያላት ሀገር ናት። ዋና ዋናዎቹ የከብት ዝርያዎች ቦረና፣ ሆሮ እና ፎገራ ሲሆኑ ለወተት እና ለስጋ ይረባሉ።",
+      "metadata": {"topic": "agriculture", "difficulty": "hard"}
+    },
+    {
+      "sample_id": "amqa_058",
+      "input_text": "የኢትዮጵያ ዋና የመስኖ ልማት ፕሮጀክት የትኛው ነው?",
+      "expected_output": "የአዋሽ ሸለቆ የመስኖ ልማት",
+      "context": "የአዋሽ ሸለቆ የመስኖ ልማት ፕሮጀክት የኢትዮጵያ ዋና የመስኖ ልማት ነው። ስኳር ድንች፣ ጥጥ እና አትክልት ይመረትበታል።",
+      "metadata": {"topic": "agriculture", "difficulty": "hard"}
+    },
+    {
+      "sample_id": "amqa_059",
+      "input_text": "ኢትዮጵያ ውስጥ ማር ለምን አስፈላጊ ነው?",
+      "expected_output": "ኢትዮጵያ በአፍሪካ ቀዳሚ የማር አምራች ናት",
+      "context": "ኢትዮጵያ በአፍሪካ ቀዳሚ የማር አምራች ሀገር ናት። ማር ለጤጅ (ለማር ወይን) ዝግጅት እና ለባህላዊ መድሃኒት ጥቅም ላይ ይውላል።",
+      "metadata": {"topic": "agriculture", "difficulty": "medium"}
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+ratings/
+ref_cache/
+checkpoints/
+*.csv

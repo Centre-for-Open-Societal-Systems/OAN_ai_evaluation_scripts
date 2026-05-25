@@ -1,0 +1,54 @@
+FROM nvidia/cuda:12.4.0-devel-ubuntu22.04
+
+ENV DEBIAN_FRONTEND=noninteractive
+ENV PYTHONUNBUFFERED=1
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    python3.10 python3.10-venv python3.10-dev python3-pip \
+    git ffmpeg libsndfile1 wget curl \
+    && ln -sf /usr/bin/python3.10 /usr/bin/python3 \
+    && ln -sf /usr/bin/python3.10 /usr/bin/python \
+    && rm -rf /var/lib/apt/lists/*
+
+RUN python3 -m pip install --no-cache-dir --upgrade pip setuptools wheel
+
+RUN pip install --no-cache-dir \
+    torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cu124
+
+# Clone and install F5-TTS (includes training scripts)
+RUN git clone https://github.com/SWivid/F5-TTS.git /app/F5-TTS
+RUN pip install --no-cache-dir -e /app/F5-TTS
+
+# Patch vocab-size mismatch handler (needed when loading pretrained base model
+# with a custom Amharic vocab that differs in size)
+COPY patch_f5tts.py /app/patch_f5tts.py
+RUN python3 /app/patch_f5tts.py
+
+# Data prep + training deps
+RUN pip install --no-cache-dir \
+    "accelerate>=0.33.0" \
+    "datasets[audio]==2.18.0" \
+    "numpy<2" \
+    soundfile \
+    librosa \
+    transformers \
+    sentencepiece \
+    jiwer
+
+# Remove torchcodec (requires libnvrtc absent in CUDA 12.4)
+RUN pip uninstall -y torchcodec || true
+
+COPY prepare_data.py           /app/prepare_data.py
+COPY train_and_eval.py         /app/train_and_eval.py
+COPY amharic_tts_normalizer.py /app/amharic_tts_normalizer.py
+
+WORKDIR /data/models
+
+# Step 1: Prepare data (downloads shunyalabs + chappM, resamples, normalizes transcripts)
+# Step 2: Orchestrated training — trains 5 epochs, evaluates, saves checkpoint, repeats
+CMD bash -c "\
+    echo '=== Step 1: Preparing training data ===' && \
+    python3 /app/prepare_data.py --output_dir /data/models/f5tts_data && \
+    echo '=== Step 2: Train + Eval orchestration (20 epochs, eval every 5) ===' && \
+    python3 /app/train_and_eval.py \
+    "

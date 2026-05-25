@@ -1,0 +1,5 @@
+gradio>=4.0
+soundfile
+numpy
+datasets
+# f5-tts installed separately below to avoid re-downloading torch/torchaudio

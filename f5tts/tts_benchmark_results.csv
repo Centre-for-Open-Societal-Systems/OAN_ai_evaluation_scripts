@@ -1,0 +1,4 @@
+Dataset,Model,Type,Avg MOS,WER,CER,Avg Latency (sec),Avg RTF,N Samples,Status
+google/fleurs (am_et),/f5tts_ckpt/model_last.pt,f5tts,2.7966,1.0158,0.8401,4.1434,0.5872,50,OK
+ALFFA_PUBLIC/amharic-test,/f5tts_ckpt/model_last.pt,f5tts,2.6622,1.0029,0.8734,5.0644,0.7789,50,OK
+shunyalabs/amharic-speech-dataset,/f5tts_ckpt/model_last.pt,f5tts,2.1379,1.0161,0.8638,5.2623,0.5662,50,OK

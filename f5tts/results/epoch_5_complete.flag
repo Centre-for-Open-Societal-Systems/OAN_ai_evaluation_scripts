@@ -1,0 +1,6 @@
+epoch=5
+timestamp=2026-04-18T13:59:43
+checkpoint=/data/models/finetune/ckpts/amharic_shunyabdu/epoch_5/model_last.pt
+avg_mos=2.9883
+wer=1.0346
+cer=0.7533

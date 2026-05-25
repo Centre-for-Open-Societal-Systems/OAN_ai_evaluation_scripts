@@ -1,0 +1,25 @@
+Epoch,Dataset,Model,Type,Avg MOS,WER,CER,Avg Latency (sec),Avg RTF,N Samples,Status
+5,google/fleurs (am_et) [test],F5TTS-amharic (epoch 5),f5tts,3.0478,1.0324,0.7773,1.8887,0.128,50,OK
+5,ALFFA_PUBLIC/amharic-test,F5TTS-amharic (epoch 5),f5tts,2.9296,0.9939,0.7385,2.1371,0.1704,50,OK
+5,chappM/amharic-bdu-asr [test],F5TTS-amharic (epoch 5),f5tts,2.9526,1.0883,0.7244,2.146,0.1711,50,OK
+5,shunyalabs/amharic-speech-dataset [test],F5TTS-amharic (epoch 5),f5tts,3.023,1.0237,0.7732,1.8168,0.1231,50,OK
+10,google/fleurs (am_et) [test],F5TTS-amharic (epoch 10),f5tts,3.0893,0.6424,0.3235,1.8427,0.1248,50,OK
+10,ALFFA_PUBLIC/amharic-test,F5TTS-amharic (epoch 10),f5tts,2.923,0.7855,0.2837,2.1367,0.1703,50,OK
+10,chappM/amharic-bdu-asr [test],F5TTS-amharic (epoch 10),f5tts,3.0028,0.5225,0.2055,2.1456,0.171,50,OK
+10,shunyalabs/amharic-speech-dataset [test],F5TTS-amharic (epoch 10),f5tts,3.1441,0.628,0.313,1.8164,0.1231,50,OK
+15,google/fleurs (am_et) [test],F5TTS-amharic (epoch 15),f5tts,2.9925,0.5077,0.2639,1.8294,0.1239,50,OK
+15,ALFFA_PUBLIC/amharic-test,F5TTS-amharic (epoch 15),f5tts,2.7913,0.7356,0.2199,2.1367,0.1703,50,OK
+15,chappM/amharic-bdu-asr [test],F5TTS-amharic (epoch 15),f5tts,2.804,0.3338,0.1334,2.1463,0.1711,50,OK
+15,shunyalabs/amharic-speech-dataset [test],F5TTS-amharic (epoch 15),f5tts,3.0397,0.4836,0.2547,1.8177,0.1231,50,OK
+20,google/fleurs (am_et) [test],F5TTS-amharic (epoch 20),f5tts,2.8974,0.5292,0.2994,1.8189,0.1232,50,OK
+20,ALFFA_PUBLIC/amharic-test,F5TTS-amharic (epoch 20),f5tts,2.7289,0.7238,0.2361,2.1368,0.1703,50,OK
+20,chappM/amharic-bdu-asr [test],F5TTS-amharic (epoch 20),f5tts,2.7822,0.3157,0.1277,2.1466,0.1711,50,OK
+20,shunyalabs/amharic-speech-dataset [test],F5TTS-amharic (epoch 20),f5tts,2.9138,0.5595,0.3158,1.8175,0.1231,50,OK
+15,google/fleurs (am_et) [test],F5TTS-amharic (epoch 15),f5tts,3.014,0.5299,0.2665,1.8472,0.1251,50,OK
+15,ALFFA_PUBLIC/amharic-test,F5TTS-amharic (epoch 15),f5tts,2.7767,0.743,0.2332,2.1373,0.1704,50,OK
+15,chappM/amharic-bdu-asr [test],F5TTS-amharic (epoch 15),f5tts,2.8247,0.3327,0.1406,2.1462,0.1711,50,OK
+15,shunyalabs/amharic-speech-dataset [test],F5TTS-amharic (epoch 15),f5tts,3.0011,0.5365,0.2817,1.8169,0.1231,50,OK
+5,google/fleurs (am_et) [test],F5TTS-amharic (epoch 5),f5tts,3.1619,0.5981,0.2769,1.8313,0.1241,50,OK
+5,ALFFA_PUBLIC/amharic-test,F5TTS-amharic (epoch 5),f5tts,2.8915,0.7467,0.2537,2.1373,0.1704,50,OK
+5,chappM/amharic-bdu-asr [test],F5TTS-amharic (epoch 5),f5tts,2.9226,0.5032,0.2036,2.1463,0.1711,50,OK
+5,shunyalabs/amharic-speech-dataset [test],F5TTS-amharic (epoch 5),f5tts,3.1709,0.585,0.27,1.8173,0.1231,50,OK

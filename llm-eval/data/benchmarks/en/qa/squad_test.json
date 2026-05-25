@@ -1,0 +1,81 @@
+{
+  "dataset_name": "squad",
+  "task_type": "qa",
+  "version": "1.0",
+  "license": "CC BY-SA 4.0",
+  "source_url": "https://rajpurkar.github.io/SQuAD-explorer/",
+  "split": "test",
+  "num_samples": 10,
+  "samples": [
+    {
+      "sample_id": "squad_001",
+      "input_text": "What is the capital of France?",
+      "expected_output": "Paris",
+      "context": "France is a country in Western Europe. Its capital is Paris, which is also its largest city and main cultural center.",
+      "metadata": {"topic": "geography", "difficulty": "easy"}
+    },
+    {
+      "sample_id": "squad_002",
+      "input_text": "When was the Declaration of Independence signed?",
+      "expected_output": "1776",
+      "context": "The United States Declaration of Independence was adopted by the Continental Congress on July 4, 1776. It declared the thirteen American colonies free from British rule.",
+      "metadata": {"topic": "history", "difficulty": "easy"}
+    },
+    {
+      "sample_id": "squad_003",
+      "input_text": "What is the largest planet in our solar system?",
+      "expected_output": "Jupiter",
+      "context": "Jupiter is the largest planet in the solar system. It is a gas giant with a mass more than two and a half times that of all the other planets combined.",
+      "metadata": {"topic": "science", "difficulty": "easy"}
+    },
+    {
+      "sample_id": "squad_004",
+      "input_text": "Who wrote Romeo and Juliet?",
+      "expected_output": "William Shakespeare",
+      "context": "Romeo and Juliet is a tragedy written by William Shakespeare early in his career. It is one of the most famous love stories in the English literary tradition.",
+      "metadata": {"topic": "literature", "difficulty": "easy"}
+    },
+    {
+      "sample_id": "squad_005",
+      "input_text": "What is the chemical symbol for water?",
+      "expected_output": "H2O",
+      "context": "Water is a chemical substance with the formula H2O. Each molecule contains one oxygen atom and two hydrogen atoms connected by covalent bonds.",
+      "metadata": {"topic": "chemistry", "difficulty": "easy"}
+    },
+    {
+      "sample_id": "squad_006",
+      "input_text": "What organ pumps blood through the body?",
+      "expected_output": "The heart",
+      "context": "The heart is a muscular organ that pumps blood through the circulatory system. It beats approximately 100,000 times per day in an adult human.",
+      "metadata": {"topic": "biology", "difficulty": "easy"}
+    },
+    {
+      "sample_id": "squad_007",
+      "input_text": "What is the speed of light in a vacuum?",
+      "expected_output": "approximately 300,000 kilometers per second",
+      "context": "The speed of light in a vacuum is approximately 299,792 kilometers per second, or about 300,000 kilometers per second. It is denoted by the letter c.",
+      "metadata": {"topic": "physics", "difficulty": "medium"}
+    },
+    {
+      "sample_id": "squad_008",
+      "input_text": "Which continent is the Sahara Desert located on?",
+      "expected_output": "Africa",
+      "context": "The Sahara is the largest hot desert in the world, located in North Africa. It covers large parts of several African countries including Algeria, Libya, and Egypt.",
+      "metadata": {"topic": "geography", "difficulty": "easy"}
+    },
+    {
+      "sample_id": "squad_009",
+      "input_text": "What programming language was created by Guido van Rossum?",
+      "expected_output": "Python",
+      "context": "Python is a high-level programming language created by Guido van Rossum and first released in 1991. It emphasizes code readability and simplicity.",
+      "metadata": {"topic": "technology", "difficulty": "medium"}
+    },
+    {
+      "sample_id": "squad_010",
+      "input_text": "What is the largest ocean on Earth?",
+      "expected_output": "The Pacific Ocean",
+      "context": "The Pacific Ocean is the largest and deepest ocean on Earth. It covers more than 63 million square miles, more than all of Earth's land area combined.",
+      "metadata": {"topic": "geography", "difficulty": "easy"}
+    }
+  ]
+}

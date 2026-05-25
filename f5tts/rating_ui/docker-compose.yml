@@ -1,0 +1,24 @@
+services:
+  f5tts-api:
+    build: .
+    image: f5tts-api
+    container_name: f5tts-api
+    ports:
+      - "7860:80"
+    environment:
+      - CHECKPOINTS_DIR=/checkpoints
+      - REF_CACHE_DIR=/ref_cache
+      - DIST_DIR=/app/dist
+    volumes:
+      - ./checkpoints:/checkpoints:ro
+      - ./ref_cache:/ref_cache:ro
+      - ./dist:/app/dist:ro
+      - ./server.py:/app/server.py:ro
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    restart: unless-stopped

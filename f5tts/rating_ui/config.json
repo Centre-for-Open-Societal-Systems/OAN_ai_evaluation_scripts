@@ -1,0 +1,29 @@
+{
+  "checkpoints_dir": "C:/Users/dadsh/Downloads/oan/f5tts/results/backup",
+  "models": {
+    "amharic": {
+      "epoch_10": "epoch_10",
+      "epoch_15": "epoch_15"
+    },
+    "english": {
+      "base": null
+    }
+  },
+  "reference": {
+    "amharic": {
+      "hf_dataset": "shunyalabs/amharic-speech-dataset",
+      "hf_split": "train",
+      "hf_skip": 30000,
+      "cache_audio": "amharic_ref.wav",
+      "cache_text":  "amharic_ref.txt"
+    },
+    "english": {
+      "cache_audio": "english_ref.wav",
+      "cache_text":  "english_ref.txt",
+      "fallback_text": "Some call me nature, others call me mother nature."
+    }
+  },
+  "ratings_csv": "ratings.csv",
+  "nfe_steps": 32,
+  "speed": 1.0
+}

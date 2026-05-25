@@ -1,0 +1,10 @@
+Dataset,Model,Type,Avg MOS,WER,CER,Avg Latency (sec),Avg RTF,N Samples,Status
+google/fleurs (am_et),AddisuSeteye/speecht5_tts_amharic,speecht5,2.1727,1.0,0.9867,0.9733,0.2139,50,OK
+ALFFA_PUBLIC/amharic-test,AddisuSeteye/speecht5_tts_amharic,speecht5,2.1143,1.0,0.9893,1.2379,0.2194,50,OK
+shunyalabs/amharic-speech-dataset,AddisuSeteye/speecht5_tts_amharic,speecht5,2.2238,1.0,0.9861,1.0493,0.2079,50,OK
+google/fleurs (am_et),AddisuSeteye/speecht5_tts_amharic2,speecht5,2.2384,1.0,0.988,0.4191,0.2128,50,OK
+ALFFA_PUBLIC/amharic-test,AddisuSeteye/speecht5_tts_amharic2,speecht5,2.2845,1.0,0.9889,0.4222,0.2112,50,OK
+shunyalabs/amharic-speech-dataset,AddisuSeteye/speecht5_tts_amharic2,speecht5,2.329,0.9959,0.9782,0.4322,0.2117,50,OK
+google/fleurs (am_et),facebook/mms-tts-amh,vits,3.199,0.4792,0.1594,4.0418,0.4064,50,OK
+ALFFA_PUBLIC/amharic-test,facebook/mms-tts-amh,vits,3.2656,0.739,0.2152,3.984,0.5803,50,OK
+shunyalabs/amharic-speech-dataset,facebook/mms-tts-amh,vits,3.2252,0.4863,0.1652,4.0237,0.4068,50,OK

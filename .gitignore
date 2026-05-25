@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Model weights & checkpoints
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+
+# Secrets
+.env
+*.pem
+
+# Jira / task tracking
+jira_tasks.md
+tasks.md
+
+# Archives
+*.zip

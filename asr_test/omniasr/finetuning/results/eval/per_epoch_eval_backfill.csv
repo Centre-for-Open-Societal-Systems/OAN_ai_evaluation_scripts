@@ -1,0 +1,7 @@
+Epoch,Dataset,Model,Type,WER,CER,Avg Latency (sec),Avg RTF,N Samples,Status
+1,google/fleurs (am_et) test,omniASR_LLM_7B_v2+lora_epoch_1,omniasr-ft,0.1876,0.0556,1.9870,0.1767,500,OK
+1,chappM/amharic-bdu-asr test,omniASR_LLM_7B_v2+lora_epoch_1,omniasr-ft,0.3028,0.1640,1.8153,0.2057,500,OK
+1,ALFFA_PUBLIC/amharic-test,omniASR_LLM_7B_v2+lora_epoch_1,omniasr-ft,0.6571,0.1113,1.4424,0.1968,359,OK
+2,google/fleurs (am_et) test,omniASR_LLM_7B_v2+lora_epoch_2,omniasr-ft,0.1875,0.0555,1.9851,0.1766,500,OK
+2,chappM/amharic-bdu-asr test,omniASR_LLM_7B_v2+lora_epoch_2,omniasr-ft,0.2984,0.1642,1.8078,0.2049,500,OK
+2,ALFFA_PUBLIC/amharic-test,omniASR_LLM_7B_v2+lora_epoch_2,omniasr-ft,0.6594,0.1117,1.4435,0.1969,359,OK
